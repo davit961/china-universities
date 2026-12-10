@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Китайские университеты — каталог</title>
+<style>
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #f4f6f9; color: #1f2937; margin: 0; padding: 20px; }
+  .container { max-width: 1300px; margin: 0 auto; }
+  header { background: linear-gradient(135deg, #dc2626, #b91c1c); color: #fff; padding: 24px; border-radius: 12px 12px 0 0; }
+  header h1 { margin: 0 0 6px; font-size: 24px; }
+  header p { margin: 0; opacity: 0.9; font-size: 14px; }
+  .panel { background: #fff; padding: 20px; border-radius: 0 0 12px 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.06); }
+  .controls { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 16px; align-items: center; }
+  #search { flex: 1; min-width: 260px; padding: 11px 14px; font-size: 15px; border: 1px solid #d1d5db; border-radius: 8px; }
+  #search:focus { outline: 2px solid #2563eb; outline-offset: -1px; border-color: transparent; }
+  .filters { display: flex; flex-wrap: wrap; gap: 14px; font-size: 14px; color: #374151; }
+  .filters label { display: flex; align-items: center; gap: 5px; cursor: pointer; user-select: none; }
+  .filters input { cursor: pointer; }
+  .stats { font-size: 14px; color: #6b7280; margin-bottom: 12px; font-weight: 600; }
+  .table-wrap { overflow-x: auto; border: 1px solid #e5e7eb; border-radius: 8px; max-height: 75vh; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; }
+  th, td { padding: 10px 12px; text-align: left; border-bottom: 1px solid #e5e7eb; white-space: nowrap; }
+  th { background: #f9fafb; font-weight: 600; position: sticky; top: 0; cursor: pointer; user-select: none; }
+  th[data-sort]:hover { background: #eef2f7; }
+  th .arrow { opacity: 0.3; font-size: 11px; }
+  th.active .arrow { opacity: 1; }
+  tr:hover { background: #f9fafb; }
+  td.rank { text-align: center; font-family: ui-monospace, monospace; font-size: 13px; }
+  td.cn { font-size: 15px; }
+  a { color: #2563eb; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .empty { text-align: center; padding: 40px; color: #9ca3af; }
+  @media (max-width: 600px) {
+    header h1 { font-size: 20px; }
+    th, td { padding: 8px 8px; font-size: 13px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <h1>🇨🇳 Китайские университеты</h1>
+    <p>Каталог из 4 мировых рейтингов (QS, ARWU, THE, MosIUR). Только материковый Китай, топ-1000.</p>
+  </header>
+  <div class="panel">
+    <div class="controls">
+      <input type="search" id="search" placeholder="Поиск: Tsinghua, 清华, Fudan, Beijing...">
+      <div class="filters">
+        <label><input type="checkbox" id="fCN"> с кит. названием</label>
+        <label><input type="checkbox" id="fURL"> с сайтом</label>
+        <label><input type="checkbox" id="fQS"> есть в QS</label>
+        <label><input type="checkbox" id="fARWU"> есть в ARWU</label>
+        <label><input type="checkbox" id="fTHE"> есть в THE</label>
+        <label><input type="checkbox" id="fMOS"> есть в MosIUR</label>
+      </div>
+    </div>
+    <div class="stats" id="stats">Загрузка…</div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th data-sort="name" class="active">Университет (EN) <span class="arrow">▲</span></th>
+            <th data-sort="cn">Кит. название <span class="arrow">▲</span></th>
+            <th>Сайт</th>
+            <th data-sort="qs">QS <span class="arrow">▲</span></th>
+            <th data-sort="arwu">ARWU <span class="arrow">▲</span></th>
+            <th data-sort="the">THE <span class="arrow">▲</span></th>
+            <th data-sort="mos">MosIUR <span class="arrow">▲</span></th>
+          </tr>
+        </thead>
+        <tbody id="tbody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<script>
+let DATA = [];
+let sortKey = 'name', sortDir = 1;
+
+fetch('data.json')
+  .then(r => r.json())
+  .then(d => { DATA = d; render(); })
+  .catch(e => {
+    document.getElementById('stats').textContent =
+      'Ошибка загрузки data.json: ' + e.message +
+      '. Убедитесь, что data.json лежит рядом с index.html, и запускайте через веб-сервер (не file://).';
+  });
+
+function rankValue(v) {
+  if (!v || v === '-') return Infinity;
+  const m = String(v).replace(/^=/, '').match(/^(\d+)/);
+  return m ? parseInt(m[1], 10) : Infinity;
+}
+
+function escapeHtml(s) {
+  return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+
+function render() {
+  const q = document.getElementById('search').value.trim().toLowerCase();
+
+  let list = DATA.filter(u => {
+    if (q && !(u.name.toLowerCase().includes(q) || (u.cn && u.cn.includes(q)))) return false;
+    if (document.getElementById('fCN').checked && !u.cn) return false;
+    if (document.getElementById('fURL').checked && !u.url) return false;
+    if (document.getElementById('fQS').checked && (!u.qs || u.qs === '-')) return false;
+    if (document.getElementById('fARWU').checked && (!u.arwu || u.arwu === '-')) return false;
+    if (document.getElementById('fTHE').checked && (!u.the || u.the === '-')) return false;
+    if (document.getElementById('fMOS').checked && (!u.mos || u.mos === '-')) return false;
+    return true;
+  });
+
+  list.sort((a, b) => {
+    let va, vb;
+    if (['qs','arwu','the','mos'].includes(sortKey)) {
+      va = rankValue(a[sortKey]); vb = rankValue(b[sortKey]);
+    } else {
+      va = (a[sortKey] || '').toLowerCase();
+      vb = (b[sortKey] || '').toLowerCase();
+    }
+    if (va < vb) return -1 * sortDir;
+    if (va > vb) return 1 * sortDir;
+    return 0;
+  });
+
+  const tbody = document.getElementById('tbody');
+  if (!list.length) {
+    tbody.innerHTML = '<tr><td colspan="7" class="empty">Ничего не найдено</td></tr>';
+  } else {
+    tbody.innerHTML = list.map(u => {
+      const cn = u.cn ? escapeHtml(u.cn) : '—';
+      const url = u.url
+        ? `<a href="${escapeHtml(u.url)}" target="_blank" rel="noopener">${escapeHtml(u.url.replace(/^https?:\/\//, ''))}</a>`
+        : '—';
+      return `<tr>
+        <td>${escapeHtml(u.name)}</td>
+        <td class="cn">${cn}</td>
+        <td>${url}</td>
+        <td class="rank">${escapeHtml(u.qs)}</td>
+        <td class="rank">${escapeHtml(u.arwu)}</td>
+        <td class="rank">${escapeHtml(u.the)}</td>
+        <td class="rank">${escapeHtml(u.mos)}</td>
+      </tr>`;
+    }).join('');
+  }
+
+  document.getElementById('stats').textContent = `Показано: ${list.length} из ${DATA.length}`;
+}
+
+document.getElementById('search').addEventListener('input', render);
+['fCN','fURL','fQS','fARWU','fTHE','fMOS'].forEach(id =>
+  document.getElementById(id).addEventListener('change', render)
+);
+
+document.querySelectorAll('th[data-sort]').forEach(th => {
+  th.addEventListener('click', () => {
+    const k = th.dataset.sort;
+    if (sortKey === k) sortDir = -sortDir;
+    else { sortKey = k; sortDir = 1; }
+    document.querySelectorAll('th').forEach(h => h.classList.remove('active'));
+    th.classList.add('active');
+    th.querySelector('.arrow').textContent = sortDir === 1 ? '▲' : '▼';
+    render();
+  });
+});
+</script>
+</body>
+</html>
