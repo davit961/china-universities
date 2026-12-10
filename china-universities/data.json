@@ -1,0 +1,2288 @@
+[
+  {
+    "name": "Air Force Medical University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Anhui Agricultural University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "安徽农业大学",
+    "url": "https://www.ahau.edu.cn/"
+  },
+  {
+    "name": "Anhui Medical University",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Anhui Normal University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "安徽师范大学",
+    "url": "https://www.ahnu.edu.cn/"
+  },
+  {
+    "name": "Anhui University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "-",
+    "cn": "安徽大学",
+    "url": "https://www.ahu.edu.cn/"
+  },
+  {
+    "name": "Anhui University of Science & Technology",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Army Medical University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Beihang University (former BUAA)",
+    "qs": "388",
+    "arwu": "101-150",
+    "the": "251–300",
+    "mos": "301-350",
+    "cn": "北京航空航天大学",
+    "url": "https://www.buaa.edu.cn/"
+  },
+  {
+    "name": "Beijing Foreign Studies University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "501-550",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Beijing Forestry University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "北京林业大学",
+    "url": "http://www.bjfu.edu.cn/"
+  },
+  {
+    "name": "Beijing Institute of Technology",
+    "qs": "259",
+    "arwu": "101-150",
+    "the": "201–250",
+    "mos": "215",
+    "cn": "北京理工大学",
+    "url": "https://www.bit.edu.cn/"
+  },
+  {
+    "name": "Beijing Jiaotong University",
+    "qs": "851-900",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "551-600",
+    "cn": "北京交通大学",
+    "url": "https://www.bjtu.edu.cn/"
+  },
+  {
+    "name": "Beijing Language and Culture University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "801-900",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Beijing Normal University",
+    "qs": "247",
+    "arwu": "101-150",
+    "the": "134",
+    "mos": "122",
+    "cn": "北京师范大学",
+    "url": "https://www.bnu.edu.cn/"
+  },
+  {
+    "name": "Beijing Technology and Business University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Beijing University of Chemical Technology",
+    "qs": "697",
+    "arwu": "201-300",
+    "the": "401–500",
+    "mos": "551-600",
+    "cn": "北京化工大学",
+    "url": "https://www.buct.edu.cn/"
+  },
+  {
+    "name": "Beijing University of Chinese Medicine",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "801-900",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Beijing University of Posts and Telecommunications",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "北京邮电大学",
+    "url": "https://www.bupt.edu.cn/"
+  },
+  {
+    "name": "Beijing University of Technology",
+    "qs": "791-800",
+    "arwu": "201-300",
+    "the": "-",
+    "mos": "551-600",
+    "cn": "北京工业大学",
+    "url": "https://www.bjut.edu.cn/"
+  },
+  {
+    "name": "Capital Medical University",
+    "qs": "-",
+    "arwu": "201-300",
+    "the": "601–800",
+    "mos": "551-600",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Capital Normal University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "801-900",
+    "cn": "首都师范大学",
+    "url": "https://www.cnu.edu.cn/"
+  },
+  {
+    "name": "Central China Normal University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "901-1000",
+    "cn": "华中师范大学",
+    "url": "https://www.ccnu.edu.cn/"
+  },
+  {
+    "name": "Central South University",
+    "qs": "491",
+    "arwu": "96",
+    "the": "251–300",
+    "mos": "233",
+    "cn": "中南大学",
+    "url": "https://www.csu.edu.cn/"
+  },
+  {
+    "name": "Central University of Finance and Economics",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "901-1000",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Chang'an University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "长安大学",
+    "url": "http://www.xahu.edu.cn/"
+  },
+  {
+    "name": "Changsha University of Science & Technology",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Changzhou University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "常州大学",
+    "url": "https://cczu.edu.cn/"
+  },
+  {
+    "name": "Chengdu University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "801–1000",
+    "mos": "901-1000",
+    "cn": "成都大学",
+    "url": "https://www.cdu.edu.cn/"
+  },
+  {
+    "name": "Chengdu University of Technology",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "成都理工大学",
+    "url": "https://www.cdut.edu.cn/"
+  },
+  {
+    "name": "Chengdu University of Traditional Chinese Medicine",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "China Agricultural University",
+    "qs": "504",
+    "arwu": "151-200",
+    "the": "-",
+    "mos": "351-400",
+    "cn": "中国农业大学",
+    "url": "https://www.cau.edu.cn/"
+  },
+  {
+    "name": "China Jiliang University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "中国计量大学",
+    "url": "https://www.cjlu.edu.cn/"
+  },
+  {
+    "name": "China Medical University (Taichung)",
+    "qs": "509",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "China Pharmaceutical University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "China University of Geosciences",
+    "qs": "851-900",
+    "arwu": "201-300",
+    "the": "-",
+    "mos": "-",
+    "cn": "中国地质大学（北京）",
+    "url": "https://www.cugb.edu.cn/"
+  },
+  {
+    "name": "China University of Geosciences Beijing",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "China University of Geosciences, Wuhan",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "901-1000",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "China University of Mining and Technology",
+    "qs": "654",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "China University of Mining and Technology-Beijing",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "中国矿业大学（北京）",
+    "url": "http://www.cumt.edu.cn/"
+  },
+  {
+    "name": "China University of Petroleum (East China)",
+    "qs": "686",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "-",
+    "cn": "中国石油大学（华东）",
+    "url": "https://www.upc.edu.cn/"
+  },
+  {
+    "name": "China University of Petroleum, Beijing",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "501–600",
+    "mos": "651-700",
+    "cn": "中国石油大学（北京）",
+    "url": "https://www.cup.edu.cn/"
+  },
+  {
+    "name": "China University of Petroleum, Huadong",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "901-1000",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Chongqing Medical University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Chongqing University",
+    "qs": "504",
+    "arwu": "151-200",
+    "the": "351–400",
+    "mos": "401-450",
+    "cn": "重庆大学",
+    "url": "https://www.cqu.edu.cn/"
+  },
+  {
+    "name": "Chongqing University of Posts and Telecommunications",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "重庆邮电大学",
+    "url": "https://www.cqupt.edu.cn/"
+  },
+  {
+    "name": "City University of",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Dalian Maritime University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "大连海事大学",
+    "url": "https://www.dlmu.edu.cn/"
+  },
+  {
+    "name": "Dalian Medical University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Dalian University of Technology",
+    "qs": "482",
+    "arwu": "151-200",
+    "the": "401–500",
+    "mos": "551-600",
+    "cn": "大连理工大学",
+    "url": "https://www.dlut.edu.cn/"
+  },
+  {
+    "name": "Dongguan University of Technology",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "东莞理工学院",
+    "url": "https://www.dgut.edu.cn/"
+  },
+  {
+    "name": "Donghua University",
+    "qs": "801-850",
+    "arwu": "401-500",
+    "the": "401–500",
+    "mos": "901-1000",
+    "cn": "东华大学",
+    "url": "https://www.dhu.edu.cn/"
+  },
+  {
+    "name": "East China Normal University",
+    "qs": "433",
+    "arwu": "201-300",
+    "the": "251–300",
+    "mos": "301-350",
+    "cn": "华东师范大学",
+    "url": "https://www.ecnu.edu.cn/"
+  },
+  {
+    "name": "East China University of Science and Technology",
+    "qs": "673",
+    "arwu": "201-300",
+    "the": "601–800",
+    "mos": "551-600",
+    "cn": "华东理工大学",
+    "url": "https://www.ecust.edu.cn/"
+  },
+  {
+    "name": "Education University of Hong Kong (EdUHK)",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Fudan University",
+    "qs": "30",
+    "arwu": "41",
+    "the": "36",
+    "mos": "143",
+    "cn": "复旦大学",
+    "url": "https://www.fudan.edu.cn/"
+  },
+  {
+    "name": "Fujian Agriculture and Forestry University",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "-",
+    "cn": "福建农林大学",
+    "url": "https://www.fafu.edu.cn/"
+  },
+  {
+    "name": "Fujian Medical University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Fujian Normal University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "福建师范大学",
+    "url": "https://www.fjnu.edu.cn/"
+  },
+  {
+    "name": "Fuzhou University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "801–1000",
+    "mos": "-",
+    "cn": "福州大学",
+    "url": "https://www.fzu.edu.cn/"
+  },
+  {
+    "name": "Gansu Agricultural University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "甘肃农业大学",
+    "url": "https://www.gsau.edu.cn/"
+  },
+  {
+    "name": "Guangdong University of Technology",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "601–800",
+    "mos": "-",
+    "cn": "广东工业大学",
+    "url": "https://www.gdut.edu.cn/"
+  },
+  {
+    "name": "Guangxi Medical University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Guangxi Normal University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "广西师范大学",
+    "url": "https://www.gxnu.edu.cn/"
+  },
+  {
+    "name": "Guangxi University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "广西大学",
+    "url": "https://www.gxu.edu.cn/"
+  },
+  {
+    "name": "Guangzhou Medical University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "801–1000",
+    "mos": "901-1000",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Guangzhou University",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "-",
+    "cn": "广州大学",
+    "url": "http://www.gzhu.edu.cn/"
+  },
+  {
+    "name": "Guangzhou University of Chinese Medicine",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Guizhou University",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "-",
+    "cn": "贵州大学",
+    "url": "http://www.gzu.edu.cn/"
+  },
+  {
+    "name": "Hainan Medical University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Hainan University",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "-",
+    "cn": "海南大学",
+    "url": "https://www.hainanu.edu.cn/"
+  },
+  {
+    "name": "Hangzhou City University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Hangzhou Dianzi University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "901-1000",
+    "cn": "杭州电子科技大学",
+    "url": "https://www.hdu.edu.cn/"
+  },
+  {
+    "name": "Hangzhou Medical College",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Hangzhou Normal University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "杭州师范大学",
+    "url": "http://www.hznu.edu.cn/"
+  },
+  {
+    "name": "Harbin Engineering University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "601–800",
+    "mos": "801-900",
+    "cn": "哈尔滨工程大学",
+    "url": "http://www.hrbeu.edu.cn/"
+  },
+  {
+    "name": "Harbin Institute of Technology",
+    "qs": "256",
+    "arwu": "101-150",
+    "the": "131",
+    "mos": "245",
+    "cn": "哈尔滨工业大学",
+    "url": "https://www.hit.edu.cn/"
+  },
+  {
+    "name": "Harbin Medical University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Hebei Medical University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Hebei Normal University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "河北师范大学",
+    "url": "http://www.hebtu.edu.cn/"
+  },
+  {
+    "name": "Hebei University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "河北大学",
+    "url": "https://www.hbu.edu.cn/"
+  },
+  {
+    "name": "Hebei University of Technology",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "河北工业大学",
+    "url": "https://www.hebut.edu.cn/"
+  },
+  {
+    "name": "Hefei University of Technology",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "-",
+    "cn": "合肥工业大学",
+    "url": "https://www.hfut.edu.cn/"
+  },
+  {
+    "name": "Heilongjiang University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "黑龙江大学",
+    "url": "http://www.hlju.edu.cn/"
+  },
+  {
+    "name": "Henan Agricultural University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "河南农业大学",
+    "url": "http://www.henau.edu.cn/"
+  },
+  {
+    "name": "Henan Normal University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "河南师范大学",
+    "url": "https://www.htu.edu.cn/"
+  },
+  {
+    "name": "Henan Polytechnic University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "河南理工大学",
+    "url": "http://www.hpu.edu.cn/"
+  },
+  {
+    "name": "Henan University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "-",
+    "cn": "河南大学",
+    "url": "https://www.henu.edu.cn/"
+  },
+  {
+    "name": "Henan University of Science and Technology",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "河南科技大学",
+    "url": "https://www.haust.edu.cn/"
+  },
+  {
+    "name": "Hohai University",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "551-600",
+    "cn": "河海大学",
+    "url": "https://www.hhu.edu.cn/"
+  },
+  {
+    "name": "Hong Kong Baptist University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "651-700",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Hong Kong Polytechnic University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "93",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Hong Kong University of Science and Technology (HKUST)",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "272",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Huaqiao University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "华侨大学",
+    "url": "https://www.hqu.edu.cn/"
+  },
+  {
+    "name": "Huazhong Agricultural University",
+    "qs": "901-950",
+    "arwu": "201-300",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "华中农业大学",
+    "url": "https://www.hzau.edu.cn/"
+  },
+  {
+    "name": "Huazhong University of Science and Technology",
+    "qs": "319",
+    "arwu": "73",
+    "the": "176",
+    "mos": "277",
+    "cn": "华中科技大学",
+    "url": "https://www.hust.edu.cn/"
+  },
+  {
+    "name": "Hubei University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "湖北大学",
+    "url": "https://www.hubu.edu.cn/"
+  },
+  {
+    "name": "Hunan Agricultural University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "湖南农业大学",
+    "url": "https://www.hunau.edu.cn/"
+  },
+  {
+    "name": "Hunan Normal University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "湖南师范大学",
+    "url": "https://www.hunnu.edu.cn/"
+  },
+  {
+    "name": "Hunan University",
+    "qs": "504",
+    "arwu": "151-200",
+    "the": "251–300",
+    "mos": "451-500",
+    "cn": "湖南大学",
+    "url": "https://www.hnu.edu.cn/"
+  },
+  {
+    "name": "Jiangnan University",
+    "qs": "851-900",
+    "arwu": "301-400",
+    "the": "601–800",
+    "mos": "-",
+    "cn": "江南大学",
+    "url": "https://www.jiangnan.edu.cn/"
+  },
+  {
+    "name": "Jiangsu University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "501–600",
+    "mos": "901-1000",
+    "cn": "江苏大学",
+    "url": "https://www.ujs.edu.cn/"
+  },
+  {
+    "name": "Jiangsu University of Science and Technology",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "江苏科技大学",
+    "url": "http://www.just.edu.cn/"
+  },
+  {
+    "name": "Jiangxi Normal University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "江西师范大学",
+    "url": "https://www.jxnu.edu.cn/"
+  },
+  {
+    "name": "Jilin Agricultural University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "吉林农业大学",
+    "url": "https://www.jlau.edu.cn/"
+  },
+  {
+    "name": "Jilin University",
+    "qs": "473",
+    "arwu": "101-150",
+    "the": "-",
+    "mos": "401-450",
+    "cn": "吉林大学",
+    "url": "https://www.jlu.edu.cn/"
+  },
+  {
+    "name": "Jinan University (China)",
+    "qs": "540",
+    "arwu": "301-400",
+    "the": "501–600",
+    "mos": "401-450",
+    "cn": "暨南大学",
+    "url": "https://jnu.edu.cn/"
+  },
+  {
+    "name": "Kunming Medical University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Kunming University of Science and Technology",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "-",
+    "cn": "昆明理工大学",
+    "url": "https://www.kmust.edu.cn/"
+  },
+  {
+    "name": "Lanzhou University",
+    "qs": "791-800",
+    "arwu": "201-300",
+    "the": "-",
+    "mos": "501-550",
+    "cn": "兰州大学",
+    "url": "https://www.lzu.edu.cn/"
+  },
+  {
+    "name": "Lanzhou University of Technology",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "兰州理工大学",
+    "url": "https://www.lut.edu.cn/"
+  },
+  {
+    "name": "Liaocheng University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "聊城大学",
+    "url": "https://www.lcu.edu.cn/"
+  },
+  {
+    "name": "Lingnan University,",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "451-500",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Nanchang University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "-",
+    "cn": "南昌大学",
+    "url": "http://www.ncu.edu.cn/"
+  },
+  {
+    "name": "Nanjing Agricultural University",
+    "qs": "951-1000",
+    "arwu": "201-300",
+    "the": "-",
+    "mos": "401-450",
+    "cn": "南京农业大学",
+    "url": "http://www.njau.edu.cn/"
+  },
+  {
+    "name": "Nanjing Forestry University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "601–800",
+    "mos": "-",
+    "cn": "南京林业大学",
+    "url": "https://www.njfu.edu.cn/"
+  },
+  {
+    "name": "Nanjing Medical University",
+    "qs": "-",
+    "arwu": "201-300",
+    "the": "801–1000",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Nanjing Normal University",
+    "qs": "951-1000",
+    "arwu": "401-500",
+    "the": "801–1000",
+    "mos": "901-1000",
+    "cn": "南京师范大学",
+    "url": "https://www.njnu.edu.cn/"
+  },
+  {
+    "name": "Nanjing Tech University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "601–800",
+    "mos": "-",
+    "cn": "南京工业大学",
+    "url": "http://www.njtech.edu.cn/"
+  },
+  {
+    "name": "Nanjing University",
+    "qs": "103",
+    "arwu": "75",
+    "the": "62",
+    "mos": "351-400",
+    "cn": "南京大学",
+    "url": "https://www.nju.edu.cn/"
+  },
+  {
+    "name": "Nanjing University of Aeronautics and Astronautics",
+    "qs": "680",
+    "arwu": "201-300",
+    "the": "601–800",
+    "mos": "501-550",
+    "cn": "南京航空航天大学",
+    "url": "https://www.nuaa.edu.cn/"
+  },
+  {
+    "name": "Nanjing University of Chinese Medicine",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Nanjing University of Finance & Economics",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Nanjing University of Information Science & Technology",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Nanjing University of Information Science and Technology",
+    "qs": "-",
+    "arwu": "-",
+    "the": "801–1000",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Nanjing University of Posts and Telecommunications",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "651-700",
+    "cn": "南京邮电大学",
+    "url": "https://www.njupt.edu.cn/"
+  },
+  {
+    "name": "Nanjing University of Science & Technology",
+    "qs": "-",
+    "arwu": "201-300",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Nanjing University of Science and Technology (NJUST)",
+    "qs": "701-710",
+    "arwu": "-",
+    "the": "601–800",
+    "mos": "351-400",
+    "cn": "南京理工大学",
+    "url": "http://www.njust.edu.cn/"
+  },
+  {
+    "name": "Nankai University",
+    "qs": "355",
+    "arwu": "151-200",
+    "the": "251–300",
+    "mos": "401-450",
+    "cn": "南开大学",
+    "url": "https://www.nankai.edu.cn/"
+  },
+  {
+    "name": "Nantong University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "南通大学",
+    "url": "https://www.ntu.edu.cn/"
+  },
+  {
+    "name": "National Taiwan Normal University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "551-600",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "National Taiwan University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "214",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "National Tsing Hua University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "801-900",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "National University of Defense Technology",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "National Yang Ming Chiao Tung University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "901-1000",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Naval Medical University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Ningbo University",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "551-600",
+    "cn": "宁波大学",
+    "url": "https://www.nbu.edu.cn/"
+  },
+  {
+    "name": "Ningxia University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "宁夏大学",
+    "url": "https://www.nxu.edu.cn/"
+  },
+  {
+    "name": "North China Electric Power University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "华北电力大学",
+    "url": "https://www.ncepu.edu.cn/"
+  },
+  {
+    "name": "North China University of Water Resources and Electric Power",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "华北水利水电大学",
+    "url": "https://www.ncwu.edu.cn/"
+  },
+  {
+    "name": "North University of",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Northeast Agricultural University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "801–1000",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Northeast Forestry University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Northeast Normal University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "801–1000",
+    "mos": "-",
+    "cn": "东北师范大学",
+    "url": "https://www.nenu.edu.cn/"
+  },
+  {
+    "name": "Northeastern University (Shenyang)",
+    "qs": "-",
+    "arwu": "201-300",
+    "the": "-",
+    "mos": "451-500",
+    "cn": "东北大学",
+    "url": "https://www.neu.edu.cn/"
+  },
+  {
+    "name": "Northeastern University, China",
+    "qs": "-",
+    "arwu": "-",
+    "the": "501–600",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Northwest A&F University",
+    "qs": "-",
+    "arwu": "201-300",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Northwest Agriculture and Forestry University",
+    "qs": "801-850",
+    "arwu": "-",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Northwest University",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "551-600",
+    "cn": "西北大学",
+    "url": "https://www.nwu.edu.cn/"
+  },
+  {
+    "name": "Northwestern Polytechnical University",
+    "qs": "499",
+    "arwu": "101-150",
+    "the": "251–300",
+    "mos": "176",
+    "cn": "西北工业大学",
+    "url": "https://www.nwpu.edu.cn/"
+  },
+  {
+    "name": "Ocean University of",
+    "qs": "801-850",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "801-900",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Ocean University of China",
+    "qs": "-",
+    "arwu": "-",
+    "the": "601–800",
+    "mos": "-",
+    "cn": "中国海洋大学",
+    "url": "http://www.ouc.edu.cn/"
+  },
+  {
+    "name": "Peking Union Medical College",
+    "qs": "-",
+    "arwu": "151-200",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Peking University",
+    "qs": "14",
+    "arwu": "23",
+    "the": "13",
+    "mos": "24",
+    "cn": "北京大学",
+    "url": "https://www.pku.edu.cn/"
+  },
+  {
+    "name": "Qilu University of Technology",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "901-1000",
+    "cn": "齐鲁工业大学",
+    "url": "https://www.qlu.edu.cn/"
+  },
+  {
+    "name": "Qingdao Agricultural University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "青岛农业大学",
+    "url": "https://www.qau.edu.cn/"
+  },
+  {
+    "name": "Qingdao University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "601–800",
+    "mos": "901-1000",
+    "cn": "青岛大学",
+    "url": "https://www.qdu.edu.cn/"
+  },
+  {
+    "name": "Qingdao University of Science & Technology",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Renmin (People’s) University of",
+    "qs": "566",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "296",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Shaanxi Normal University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "901-1000",
+    "cn": "陕西师范大学",
+    "url": "https://www.snnu.edu.cn/"
+  },
+  {
+    "name": "Shaanxi University of Science & Technology",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Shandong Agricultural University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "山东农业大学",
+    "url": "http://www.sdau.edu.cn/"
+  },
+  {
+    "name": "Shandong First Medical University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Shandong Normal University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "山东师范大学",
+    "url": "http://www.sdnu.edu.cn/"
+  },
+  {
+    "name": "Shandong University",
+    "qs": "339",
+    "arwu": "101-150",
+    "the": "251–300",
+    "mos": "351-400",
+    "cn": "山东大学",
+    "url": "https://www.sdu.edu.cn/"
+  },
+  {
+    "name": "Shandong University of Science and Technology",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "山东科技大学",
+    "url": "https://www.sdust.edu.cn/"
+  },
+  {
+    "name": "Shandong University of Technology",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "山东理工大学",
+    "url": "https://www.sdut.edu.cn/"
+  },
+  {
+    "name": "Shanghai International Studies University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Shanghai Jiao Tong University",
+    "qs": "47",
+    "arwu": "30",
+    "the": "40",
+    "mos": "48",
+    "cn": "上海交通大学",
+    "url": "https://www.sjtu.edu.cn/"
+  },
+  {
+    "name": "Shanghai Normal University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "上海师范大学",
+    "url": "https://www.shnu.edu.cn/"
+  },
+  {
+    "name": "Shanghai Ocean University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "上海海洋大学",
+    "url": "https://www.shou.edu.cn/"
+  },
+  {
+    "name": "Shanghai University",
+    "qs": "465",
+    "arwu": "201-300",
+    "the": "501–600",
+    "mos": "301-350",
+    "cn": "上海大学",
+    "url": "https://www.shu.edu.cn/"
+  },
+  {
+    "name": "Shanghai University of Finance and Economics",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Shanghai University of Traditional Chinese Medicine",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "ShanghaiTech University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "651-700",
+    "cn": "上海科技大学",
+    "url": "https://www.shanghaitech.edu.cn/"
+  },
+  {
+    "name": "Shantou University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "汕头大学",
+    "url": "https://www.stu.edu.cn/"
+  },
+  {
+    "name": "Shanxi Medical University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Shanxi University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "山西大学",
+    "url": "https://www.sxu.edu.cn/"
+  },
+  {
+    "name": "Shenyang Pharmaceutical University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Shenzhen MSU-BIT University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Shenzhen University",
+    "qs": "452",
+    "arwu": "201-300",
+    "the": "351–400",
+    "mos": "401-450",
+    "cn": "深圳大学",
+    "url": "https://www.szu.edu.cn/"
+  },
+  {
+    "name": "Shihezi University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "石河子大学",
+    "url": "http://www.shzu.edu.cn/"
+  },
+  {
+    "name": "Sichuan Agricultural University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "四川农业大学",
+    "url": "https://www.sicau.edu.cn/"
+  },
+  {
+    "name": "Sichuan University",
+    "qs": "324",
+    "arwu": "87",
+    "the": "201–250",
+    "mos": "229",
+    "cn": "四川大学",
+    "url": "https://www.scu.edu.cn/"
+  },
+  {
+    "name": "Soochow University (China)",
+    "qs": "801-850",
+    "arwu": "101-150",
+    "the": "-",
+    "mos": "551-600",
+    "cn": "苏州大学",
+    "url": "https://www.suda.edu.cn/"
+  },
+  {
+    "name": "Soochow University, China",
+    "qs": "-",
+    "arwu": "-",
+    "the": "501–600",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "South China Agricultural University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "-",
+    "cn": "华南农业大学",
+    "url": "https://www.scau.edu.cn/"
+  },
+  {
+    "name": "South China Normal University",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "601–800",
+    "mos": "801-900",
+    "cn": "华南师范大学",
+    "url": "https://www.scnu.edu.cn/"
+  },
+  {
+    "name": "South China University of Technology",
+    "qs": "377",
+    "arwu": "101-150",
+    "the": "251–300",
+    "mos": "401-450",
+    "cn": "华南理工大学",
+    "url": "https://www.scut.edu.cn/"
+  },
+  {
+    "name": "Southeast University,",
+    "qs": "392",
+    "arwu": "101-150",
+    "the": "251–300",
+    "mos": "218",
+    "cn": "东南大学",
+    "url": "https://www.seu.edu.cn/"
+  },
+  {
+    "name": "Southern Medical University",
+    "qs": "-",
+    "arwu": "201-300",
+    "the": "251–300",
+    "mos": "601-650",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Southern University of Science and Technology (SUSTech)",
+    "qs": "343",
+    "arwu": "101-150",
+    "the": "160",
+    "mos": "301-350",
+    "cn": "南方科技大学",
+    "url": "http://www.sustech.edu.cn/"
+  },
+  {
+    "name": "Southwest Jiaotong University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "801–1000",
+    "mos": "551-600",
+    "cn": "西南交通大学",
+    "url": "https://www.swjtu.edu.cn/"
+  },
+  {
+    "name": "Southwest Medical University",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Southwest Petroleum University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "西南石油大学",
+    "url": "https://www.swpu.edu.cn/"
+  },
+  {
+    "name": "Southwest University",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "西南大学",
+    "url": "http://www.swu.edu.cn/"
+  },
+  {
+    "name": "Southwest University of Science and Technology",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "西南科技大学",
+    "url": "https://www.swust.edu.cn/"
+  },
+  {
+    "name": "Southwestern University of Finance and Economics",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "801-900",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Sun Yat-sen University (SYSU)",
+    "qs": "276",
+    "arwu": "65",
+    "the": "201–250",
+    "mos": "183",
+    "cn": "中山大学",
+    "url": "http://www.sysu.edu.cn/"
+  },
+  {
+    "name": "Suzhou University of Science and Technology",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "苏州科技大学",
+    "url": "https://www.usts.edu.cn/"
+  },
+  {
+    "name": "Taipei Medical University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Taiyuan University of Science and Technology",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "太原科技大学",
+    "url": "https://www.tyust.edu.cn/"
+  },
+  {
+    "name": "Taiyuan University of Technology",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "太原理工大学",
+    "url": "https://www.tyut.edu.cn/"
+  },
+  {
+    "name": "The Chinese University of",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "35",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "The Chinese University of Hong Kong, Shenzhen",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "The University of",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "97",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Tiangong University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "天津工业大学",
+    "url": "https://www.tiangong.edu.cn/"
+  },
+  {
+    "name": "Tianjin Medical University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "601-650",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Tianjin University",
+    "qs": "257",
+    "arwu": "101-150",
+    "the": "201–250",
+    "mos": "135",
+    "cn": "天津大学",
+    "url": "http://www.tju.edu.cn/"
+  },
+  {
+    "name": "Tianjin University of Technology",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "天津理工大学",
+    "url": "https://www.tjut.edu.cn/"
+  },
+  {
+    "name": "Tongji University",
+    "qs": "177",
+    "arwu": "101-150",
+    "the": "141",
+    "mos": "139",
+    "cn": "同济大学",
+    "url": "https://www.tongji.edu.cn/"
+  },
+  {
+    "name": "Tsinghua University",
+    "qs": "17",
+    "arwu": "18",
+    "the": "12",
+    "mos": "76",
+    "cn": "清华大学",
+    "url": "https://www.tsinghua.edu.cn/"
+  },
+  {
+    "name": "University of",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "651-700",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "University of Chinese Academy of Sciences (UCAS)",
+    "qs": "362",
+    "arwu": "-",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "University of Electronic Science and Technology of",
+    "qs": "519",
+    "arwu": "151-200",
+    "the": "-",
+    "mos": "351-400",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "University of Electronic Science and Technology of China",
+    "qs": "-",
+    "arwu": "-",
+    "the": "301–350",
+    "mos": "-",
+    "cn": "电子科技大学",
+    "url": "https://www.uestc.edu.cn/"
+  },
+  {
+    "name": "University of International Business and Economics",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "501–600",
+    "mos": "551-600",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "University of Jinan",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "济南大学",
+    "url": "https://www.ujn.edu.cn/"
+  },
+  {
+    "name": "University of Science and Technology Beijing",
+    "qs": "480",
+    "arwu": "201-300",
+    "the": "-",
+    "mos": "301-350",
+    "cn": "北京科技大学",
+    "url": "https://www.ustb.edu.cn/"
+  },
+  {
+    "name": "University of Science and Technology of",
+    "qs": "132",
+    "arwu": "40",
+    "the": "-",
+    "mos": "125",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "University of Science and Technology of China",
+    "qs": "-",
+    "arwu": "-",
+    "the": "51",
+    "mos": "-",
+    "cn": "中国科学技术大学",
+    "url": "https://www.ustc.edu.cn/"
+  },
+  {
+    "name": "University of Shanghai for Science and Technology",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "901-1000",
+    "cn": "上海理工大学",
+    "url": "https://www.usst.edu.cn/"
+  },
+  {
+    "name": "University of South",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Wenzhou Medical University",
+    "qs": "-",
+    "arwu": "401-500",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Wenzhou University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "801–1000",
+    "mos": "-",
+    "cn": "温州大学",
+    "url": "http://www.wzu.edu.cn/"
+  },
+  {
+    "name": "Westlake University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Wuhan Institute of Technology",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "武汉工程大学",
+    "url": "https://www.wit.edu.cn/"
+  },
+  {
+    "name": "Wuhan University",
+    "qs": "186",
+    "arwu": "81",
+    "the": "122",
+    "mos": "173",
+    "cn": "武汉大学",
+    "url": "https://www.whu.edu.cn/"
+  },
+  {
+    "name": "Wuhan University of Science and Technology",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "武汉科技大学",
+    "url": "https://www.wust.edu.cn/"
+  },
+  {
+    "name": "Wuhan University of Technology",
+    "qs": "951-1000",
+    "arwu": "201-300",
+    "the": "-",
+    "mos": "601-650",
+    "cn": "武汉理工大学",
+    "url": "https://www.whut.edu.cn/"
+  },
+  {
+    "name": "Xi'an Jiaotong University",
+    "qs": "305",
+    "arwu": "92",
+    "the": "201–250",
+    "mos": "-",
+    "cn": "西安交通大学",
+    "url": "http://www.xjtu.edu.cn/"
+  },
+  {
+    "name": "Xi'an Jiaotong-Liverpool University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "601–800",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Xi'an University of Architecture and Technology",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "西安建筑科技大学",
+    "url": "https://www.xauat.edu.cn/"
+  },
+  {
+    "name": "Xi'an University of Science and Technology",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "西安科技大学",
+    "url": "https://www.xust.edu.cn/"
+  },
+  {
+    "name": "Xi'an University of Technology",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "西安理工大学",
+    "url": "https://www.xaut.edu.cn/"
+  },
+  {
+    "name": "Xiamen University",
+    "qs": "341",
+    "arwu": "101-150",
+    "the": "251–300",
+    "mos": "282",
+    "cn": "厦门大学",
+    "url": "https://www.xmu.edu.cn/"
+  },
+  {
+    "name": "Xian Jiao Tong University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "-",
+    "mos": "167",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Xiangtan University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "湘潭大学",
+    "url": "https://www.xtu.edu.cn/"
+  },
+  {
+    "name": "Xidian University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "601–800",
+    "mos": "351-400",
+    "cn": "西安电子科技大学",
+    "url": "https://www.xidian.edu.cn/"
+  },
+  {
+    "name": "Xinjiang University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "新疆大学",
+    "url": "http://www.xju.edu.cn/"
+  },
+  {
+    "name": "Xuzhou Medical University",
+    "qs": "-",
+    "arwu": "701-800",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Yangtze University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "长江大学",
+    "url": "http://www.yangtzeu.edu.cn/"
+  },
+  {
+    "name": "Yangzhou University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "501–600",
+    "mos": "-",
+    "cn": "扬州大学",
+    "url": "https://www.yzu.edu.cn/"
+  },
+  {
+    "name": "Yanshan University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "燕山大学",
+    "url": "https://www.ysu.edu.cn/"
+  },
+  {
+    "name": "Yantai University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "烟台大学",
+    "url": "https://www.ytu.edu.cn/"
+  },
+  {
+    "name": "Yunnan University",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "-",
+    "mos": "701-800",
+    "cn": "云南大学",
+    "url": "https://www.ynu.edu.cn/"
+  },
+  {
+    "name": "Zhejiang A&F University",
+    "qs": "-",
+    "arwu": "801-900",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Zhejiang Chinese Medical University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Zhejiang Gongshang University",
+    "qs": "-",
+    "arwu": "-",
+    "the": "801–1000",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  },
+  {
+    "name": "Zhejiang Normal University",
+    "qs": "-",
+    "arwu": "601-700",
+    "the": "601–800",
+    "mos": "901-1000",
+    "cn": "浙江师范大学",
+    "url": "https://www.zjnu.edu.cn/"
+  },
+  {
+    "name": "Zhejiang Sci-Tech University",
+    "qs": "-",
+    "arwu": "501-600",
+    "the": "-",
+    "mos": "-",
+    "cn": "浙江理工大学",
+    "url": "https://www.zstu.edu.cn/"
+  },
+  {
+    "name": "Zhejiang University",
+    "qs": "49",
+    "arwu": "24",
+    "the": "39",
+    "mos": "113",
+    "cn": "浙江大学",
+    "url": "https://www.zju.edu.cn/"
+  },
+  {
+    "name": "Zhejiang University of Technology",
+    "qs": "-",
+    "arwu": "301-400",
+    "the": "501–600",
+    "mos": "701-800",
+    "cn": "浙江工业大学",
+    "url": "https://www.zjut.edu.cn/"
+  },
+  {
+    "name": "Zhengzhou University",
+    "qs": "618",
+    "arwu": "151-200",
+    "the": "-",
+    "mos": "901-1000",
+    "cn": "郑州大学",
+    "url": "http://www.zzu.edu.cn/"
+  },
+  {
+    "name": "Zhongnan University of Economics and Law",
+    "qs": "-",
+    "arwu": "901-1000",
+    "the": "-",
+    "mos": "-",
+    "cn": "",
+    "url": ""
+  }
+]
